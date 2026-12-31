@@ -1,5 +1,5 @@
 # Crispy Brussels Sprouts with Bacon and Cider Glaze
-*Benchmark: Fleming's / Ruth's Chris / Eddie V's / STK*
+*Benchmark: Fleming's / Ruth's Chris / Eddie V's / STK / Steak 48*
 *Serves 4 · 40 min · Allergens: none listed*
 
 ## Ingredients

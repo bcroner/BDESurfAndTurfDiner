@@ -1,5 +1,5 @@
 # Split and Broiled Jumbo Whole Lobster
-*Benchmark: Smith & Wollensky / The Palm*
+*Benchmark: Smith & Wollensky / The Palm / Wolfgang's*
 *Serves 2 · 45 min · Allergens: milk, wheat, shellfish*
 
 ## Ingredients

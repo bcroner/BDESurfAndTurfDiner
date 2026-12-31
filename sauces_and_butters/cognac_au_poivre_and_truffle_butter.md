@@ -1,5 +1,5 @@
 # Cognac Peppercorn Sauce & Black Truffle Compound Butter
-*Benchmark: Morton's / Mastro's / STK*
+*Benchmark: Morton's / Mastro's / STK / Wolfgang's*
 *Serves 4 · 25 min + 2 hr chill · Allergens: milk*
 
 ## Cognac Au Poivre Reduction

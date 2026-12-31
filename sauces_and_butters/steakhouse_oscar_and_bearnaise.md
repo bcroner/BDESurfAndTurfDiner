@@ -1,5 +1,5 @@
 # Steakhouse Oscar Topping & Classic Béarnaise
-*Benchmark: Fleming's / Ruth's Chris / Morton's / The Palm / Perry's*
+*Benchmark: Fleming's / Ruth's Chris / Morton's / The Palm / Perry's / Truluck's / Steak 48*
 *Serves 4 · 35 min · Allergens: milk, egg, shellfish*
 
 ## Classic Béarnaise Emulsion

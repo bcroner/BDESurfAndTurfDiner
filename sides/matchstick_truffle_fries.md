@@ -1,5 +1,5 @@
 # Matchstick Parmesan-Truffle Fries
-*Benchmark: Morton's / The Capital Grille / Del Frisco's / STK*
+*Benchmark: Morton's / The Capital Grille / Del Frisco's / STK / Truluck's*
 *Serves 4 · 1 hr · Allergens: milk*
 
 ## Ingredients

@@ -1,5 +1,5 @@
 # Pepper-Crusted Seared Ahi Steak
-*Benchmark: Fleming's / Ruth's Chris*
+*Benchmark: Fleming's / Ruth's Chris / Truluck's*
 *Serves 2 · 25 min · Allergens: wheat, soy, fish, sesame*
 
 ## Ingredients

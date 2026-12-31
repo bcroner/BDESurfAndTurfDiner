@@ -1,5 +1,5 @@
 # Loaded One-Pound Baker and Twice-Baked Potato
-*Benchmark: Fleming's / Ruth's Chris / Morton's / Mastro's / Del Frisco's / Smith & Wollensky*
+*Benchmark: Fleming's / Ruth's Chris / Morton's / Mastro's / Del Frisco's / Smith & Wollensky / Wolfgang's / Steak 48 / Chart House*
 *Serves 4 · 1 hr 30 min · Allergens: milk, fish*
 
 ## Ingredients

@@ -1,5 +1,5 @@
 # Shrimp, Green Bean, and Bacon Salad
-*Benchmark: The Palm*
+*Benchmark: The Palm / Wolfgang's*
 *Serves 2 · 25 min · Allergens: shellfish*
 
 ## Ingredients

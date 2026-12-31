@@ -1,5 +1,5 @@
 # Steakhouse Wedge
-*Benchmark: Fleming's / Ruth's Chris / Morton's / Mastro's / The Capital Grille / STK*
+*Benchmark: Fleming's / Ruth's Chris / Morton's / Mastro's / The Capital Grille / STK / Wolfgang's / Truluck's / Steak 48*
 *Serves 4 · 25 min · Allergens: milk, egg, fish*
 
 ## Ingredients

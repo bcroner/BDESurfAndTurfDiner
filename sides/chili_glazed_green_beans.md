@@ -1,5 +1,5 @@
 # Chili-Glazed Green Beans
-*Benchmark: Fleming's*
+*Benchmark: Fleming's / Chart House*
 *Serves 4 · 20 min · Allergens: milk, wheat, soy, peanuts, tree nuts*
 
 ## Ingredients

@@ -1,5 +1,5 @@
 # Parker House Rolls and Whipped Butter
-*Benchmark: Mastro's / Ocean Prime*
+*Benchmark: Mastro's / Ocean Prime / Truluck's*
 *Serves 12 · 3 hr · Allergens: milk, egg, wheat*
 
 ## Ingredients

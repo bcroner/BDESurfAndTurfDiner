@@ -1,5 +1,5 @@
 # Classic Steakhouse Creamed Spinach & Gorgonzola Fries
-*Benchmark: Ruth's Chris / Morton's / Mastro's / Smith & Wollensky / The Palm / Wolfgang's*
+*Benchmark: Ruth's Chris / Morton's / Mastro's / Smith & Wollensky / The Palm / Wolfgang's / Truluck's / Steak 48 / Chart House*
 *Serves 4 · 1 hr · Allergens: milk, wheat*
 
 ## Creamed Spinach

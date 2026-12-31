@@ -23,4 +23,4 @@
 2. **Bake Thin:** Divide among five 9 inch pans, about 1/2 inch deep, and bake at `350°F` for `18–22 minutes`. Chill, then split each for ten layers.
 3. **Syrup:** Simmer 1 cup pineapple juice with remaining sugar `6 minutes`. Brush on every layer.
 4. **Icing:** Beat butter smooth, add cream cheese in pieces, then powdered sugar and vanilla. Stop as soon as it is smooth.
-5. **Build:** Spread 1/3 cup icing between layers, coat the outside, and press on walnuts. Chill `2 hours` and serve slices with warm syrup.
+5. **Build:** Spread 1/3 cup icing between layers, coat the outside, and press on walnuts. Chill `2 hours` and serve slices with warm syrup. For the Texas version, swap the walnuts for spiced candied pecans and the syrup for warm butterscotch.

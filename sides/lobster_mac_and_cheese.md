@@ -1,5 +1,5 @@
 # Maine Lobster Mac & Cheese
-*Benchmark: Ruth's Chris / Morton's / Mastro's / The Capital Grille / Del Frisco's / Ocean Prime / STK / Fleming's*
+*Benchmark: Ruth's Chris / Morton's / Mastro's / The Capital Grille / Del Frisco's / Ocean Prime / STK / Wolfgang's / Steak 48 / Fleming's*
 *Serves 6 · 50 min · Allergens: milk, wheat, shellfish*
 
 ## Ingredients

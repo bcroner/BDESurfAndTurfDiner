@@ -1,5 +1,5 @@
 # Lyonnaise Potatoes
-*Benchmark: Ruth's Chris*
+*Benchmark: Ruth's Chris / Truluck's*
 *Serves 4 · 40 min · Allergens: milk*
 
 ## Ingredients

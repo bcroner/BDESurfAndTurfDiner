@@ -4,32 +4,32 @@
 
 This repository reverse-engineers the signature dishes of America's top steakhouse and seafood chains, the tier just below the world's best restaurants. It uses superior prime and Wagyu sourcing, precise thermal control, and house-made reductions at a fraction of restaurant markup.
 
-**162 recipes. 18 restaurants. 383 of their menu items matched to a recipe here.** Start with the [House Menu](menus/HOUSE_MENU.md).
+**164 recipes. 18 restaurants. 458 of their menu items matched to a recipe here.** Start with the [House Menu](menus/HOUSE_MENU.md).
 
 ## Knockoff Menus
 
-| Restaurant | Items matched | Checked against a published menu |
+| Restaurant | Items matched | Source |
 |---|---|---|
-| [Fleming's Prime Steakhouse & Wine Bar](menus/flemings.md) | 48 | Yes |
-| [Ruth's Chris Steak House](menus/ruths_chris.md) | 36 | Yes |
-| [Morton's The Steakhouse](menus/mortons.md) | 43 | Yes |
-| [Mastro's Steakhouse / Mastro's Ocean Club](menus/mastros.md) | 46 | Yes |
-| [The Capital Grille](menus/capital_grille.md) | 22 | Yes |
-| [Del Frisco's Double Eagle Steakhouse](menus/del_friscos.md) | 28 | Yes |
-| [Eddie V's Prime Seafood](menus/eddie_vs.md) | 18 | Yes |
-| [Ocean Prime](menus/ocean_prime.md) | 28 | Yes |
-| [Smith & Wollensky](menus/smith_and_wollensky.md) | 23 | Yes |
-| [The Palm](menus/the_palm.md) | 19 | Yes |
-| [STK Steakhouse](menus/stk.md) | 22 | Yes |
-| [Perry's Steakhouse & Grille](menus/perrys.md) | 10 | Yes |
-| [Lawry's The Prime Rib](menus/lawrys.md) | 11 | Yes |
-| [Wolfgang's Steakhouse (New York porterhouse-house style)](menus/wolfgangs.md) | 6 | No |
-| [Truluck's Ocean's Finest Seafood & Crab](menus/trulucks.md) | 7 | No |
-| [Steak 48 / Steak 44](menus/steak_48.md) | 6 | No |
-| [Chart House](menus/chart_house.md) | 5 | No |
-| [Fogo de Chão](menus/fogo_de_chao.md) | 5 | No |
+| [Fleming's Prime Steakhouse & Wine Bar](menus/flemings.md) | 48 | Restaurant site |
+| [Ruth's Chris Steak House](menus/ruths_chris.md) | 36 | Restaurant site |
+| [Morton's The Steakhouse](menus/mortons.md) | 43 | Restaurant site |
+| [Mastro's Steakhouse / Mastro's Ocean Club](menus/mastros.md) | 46 | Restaurant site and listings |
+| [The Capital Grille](menus/capital_grille.md) | 22 | Menu listings |
+| [Del Frisco's Double Eagle Steakhouse](menus/del_friscos.md) | 28 | Restaurant site |
+| [Eddie V's Prime Seafood](menus/eddie_vs.md) | 18 | Restaurant site and listings |
+| [Ocean Prime](menus/ocean_prime.md) | 28 | Restaurant site |
+| [Smith & Wollensky](menus/smith_and_wollensky.md) | 23 | Restaurant site |
+| [The Palm](menus/the_palm.md) | 19 | Restaurant site |
+| [STK Steakhouse](menus/stk.md) | 22 | Menu listings |
+| [Perry's Steakhouse & Grille](menus/perrys.md) | 10 | Restaurant site and listings |
+| [Lawry's The Prime Rib](menus/lawrys.md) | 11 | Menu listings |
+| [Wolfgang's Steakhouse](menus/wolfgangs.md) | 25 | Restaurant site |
+| [Truluck's Ocean's Finest Seafood & Crab](menus/trulucks.md) | 31 | Restaurant site |
+| [Steak 48](menus/steak_48.md) | 25 | Restaurant site and listings |
+| [Chart House](menus/chart_house.md) | 17 | Restaurant site |
+| [Fogo de Chão](menus/fogo_de_chao.md) | 6 | Restaurant site and listings |
 
-Each menu page gives its source and prices where one was published. The five marked "No" list dishes those restaurants are widely known for and still need checking.
+Every menu was checked on December 31, 2026. Each page names its sources and gives prices where found. Steak 48 has no prices because only older menus were available.
 
 **These recipes are reconstructions.** They were worked out from menu descriptions and standard kitchen technique, not from any restaurant's own recipes, and they have not been test-cooked. Cook each one once before serving it to guests, and correct the card.
 

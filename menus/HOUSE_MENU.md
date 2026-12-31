@@ -70,6 +70,7 @@ Steaks, burgers, eggs, and seafood may be served raw or undercooked. See [food s
 | [Carving-Cart Standing Prime Rib](../butchery/carving_cart_prime_rib.md) | 8 | 6 hr + 48 hr brine | milk |
 | [Coffee-Crusted Dry-Aged Strip with Shallot Butter (18 oz)](../butchery/coffee_crusted_strip.md) | 2 | 1 hr | milk |
 | [Filet Medallions with Cabernet Demi-Glace](../butchery/filet_medallions_cabernet.md) | 2 | 40 min | milk |
+| [Slow Fire-Roasted Beef Ribs, Churrasco Style](../butchery/fire_roasted_beef_ribs.md) | 6 | 6 hr | none listed |
 | [Gorgonzola-Crusted Filet with Bacon and Scallion (10 oz)](../butchery/gorgonzola_crusted_filet.md) | 1 | 50 min | milk, wheat, fish |
 | [Skewered Picanha, Rodízio Style](../butchery/picanha_rodizio.md) | 6 | 1 hr | none listed |
 | [Porcini-Rubbed Bone-In Ribeye with Aged Balsamic (22 oz)](../butchery/porcini_ribeye_balsamic.md) | 2 | 1 hr 15 min | milk |
@@ -107,7 +108,7 @@ Steaks, burgers, eggs, and seafood may be served raw or undercooked. See [food s
 | [Blackened Snapper with Corn Emulsion](../seafood/blackened_snapper_corn.md) | 2 | 40 min | milk, fish |
 | [Broiled Twin Cold-Water Lobster Tails (8 oz each)](../seafood/broiled_cold_water_lobster_tails.md) | 2 | 25 min | milk, shellfish |
 | [Grand Chilled Seafood Tower](../seafood/chilled_seafood_tower.md) | 4 | 1 hr 15 min | egg, fish, shellfish, mollusks |
-| [Coconut Shrimp with Plum-Ginger Dip](../seafood/coconut_shrimp.md) | 4 | 40 min | wheat, shellfish, coconut |
+| [Coconut Shrimp with Citrus-Chili and Coconut-Soy Dips](../seafood/coconut_shrimp.md) | 4 | 40 min | wheat, soy, shellfish, coconut |
 | [Colossal Maryland Lump Crab Cakes (No-Filler Spec)](../seafood/colossal_lump_crab_cakes.md) | 4 | 25 min + 1 hr chill | milk, egg, wheat, fish, shellfish |
 | [Dover Sole Meunière, Filleted Tableside](../seafood/dover_sole_meuniere.md) | 2 | 25 min | milk, wheat, fish |
 | [Garlic-Panko Crusted Sea Bass](../seafood/garlic_crusted_sea_bass.md) | 2 | 35 min | milk, wheat, fish, tree nuts |
@@ -119,6 +120,7 @@ Steaks, burgers, eggs, and seafood may be served raw or undercooked. See [food s
 | [Miso-Marinated Chilean Sea Bass](../seafood/miso_marinated_sea_bass.md) | 4 | 40 min + 24 hr marinade | wheat, soy, fish |
 | [New Orleans Barbecue Shrimp](../seafood/new_orleans_barbecue_shrimp.md) | 4 | 30 min | milk, wheat, fish, shellfish |
 | [Red King Crab Legs with Drawn Butter](../seafood/red_king_crab_legs.md) | 2 | 20 min | milk, shellfish |
+| [Redfish Pontchartrain](../seafood/redfish_pontchartrain.md) | 4 | 50 min | milk, fish, shellfish |
 | [Pan-Roasted Sea Bass, Potato Purée, Truffle Vinaigrette](../seafood/sea_bass_truffle_vinaigrette.md) | 2 | 50 min | milk, fish |
 | [Pepper-Crusted Seared Ahi Steak](../seafood/seared_ahi_tuna_steak.md) | 2 | 25 min | wheat, soy, fish, sesame |
 | [Seared Sea Scallops with Parmesan Risotto](../seafood/seared_scallops_parmesan_risotto.md) | 2 | 45 min | milk, mollusks |

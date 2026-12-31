@@ -1,5 +1,5 @@
 # Reverse-Seared Tomahawk for the Table (36 oz)
-*Benchmark: Fleming's / Morton's / Mastro's / STK*
+*Benchmark: Fleming's / Morton's / Mastro's / STK / Wolfgang's*
 *Serves 3 · 2 hr + overnight brine · Allergens: milk, wheat, soy*
 
 ## Ingredients

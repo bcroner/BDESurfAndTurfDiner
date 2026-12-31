@@ -1,5 +1,5 @@
 # Thick-Cut Beer-Battered Onion Rings
-*Benchmark: Fleming's / Morton's / Del Frisco's / Steak 48*
+*Benchmark: Fleming's / Morton's / Del Frisco's / Wolfgang's*
 *Serves 4 · 40 min · Allergens: egg, wheat*
 
 ## Ingredients

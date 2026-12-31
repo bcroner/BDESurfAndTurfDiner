@@ -1,5 +1,5 @@
 # Sautéed Mushrooms and Onions
-*Benchmark: Fleming's / Morton's / The Capital Grille / Del Frisco's*
+*Benchmark: Fleming's / Morton's / The Capital Grille / Del Frisco's / Wolfgang's / Steak 48 / Chart House*
 *Serves 4 · 35 min · Allergens: milk*
 
 ## Ingredients

@@ -1,5 +1,5 @@
 # Chophouse Hash Brown Cake
-*Benchmark: Smith & Wollensky / The Palm / Steak 48*
+*Benchmark: Smith & Wollensky / The Palm*
 *Serves 4 · 45 min + chill · Allergens: milk*
 
 ## Ingredients

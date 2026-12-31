@@ -1,5 +1,5 @@
 # Tableside Caesar
-*Benchmark: Fleming's / Ruth's Chris / Morton's / Mastro's / The Palm*
+*Benchmark: Fleming's / Ruth's Chris / Morton's / Mastro's / The Palm / Wolfgang's / Truluck's / Steak 48 / Chart House*
 *Serves 4 · 25 min · Allergens: milk, egg, wheat, fish*
 
 ## Ingredients

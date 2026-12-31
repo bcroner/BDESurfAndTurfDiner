@@ -1,5 +1,5 @@
 # Red-Wine Braised Short Rib
-*Benchmark: STK / Fogo de Chão*
+*Benchmark: STK / Steak 48*
 *Serves 4 · 4 hr 30 min · Allergens: none listed*
 
 ## Ingredients

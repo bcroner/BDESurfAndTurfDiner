@@ -1,5 +1,5 @@
 # Sweet Chili Calamari with Cashews
-*Benchmark: Fleming's / Del Frisco's / Eddie V's / Ocean Prime / STK*
+*Benchmark: Fleming's / Del Frisco's / Eddie V's / Ocean Prime / STK / Truluck's*
 *Serves 4 · 35 min · Allergens: milk, mollusks, tree nuts*
 
 ## Ingredients

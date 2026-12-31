@@ -1,5 +1,5 @@
 # Sizzling 500°F Center-Cut Filet Mignon (10 oz)
-*Benchmark: Fleming's / Ruth's Chris / Morton's / Mastro's / The Capital Grille / Smith & Wollensky / Perry's*
+*Benchmark: Fleming's / Ruth's Chris / Morton's / Mastro's / The Capital Grille / Smith & Wollensky / Perry's / Wolfgang's / Truluck's / Steak 48 / Chart House*
 *Serves 1 · 45 min + 12 hr brine · Allergens: milk*
 
 ## Ingredients

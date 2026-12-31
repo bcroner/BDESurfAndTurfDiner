@@ -1,5 +1,5 @@
 # Crisp Calamari with Hot Cherry Peppers
-*Benchmark: Mastro's / The Capital Grille / The Palm / Perry's*
+*Benchmark: Mastro's / The Capital Grille / The Palm / Perry's / Steak 48*
 *Serves 4 · 35 min · Allergens: milk, wheat, mollusks*
 
 ## Ingredients

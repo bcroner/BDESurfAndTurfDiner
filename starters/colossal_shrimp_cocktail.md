@@ -1,5 +1,5 @@
 # Colossal Shrimp Cocktail
-*Benchmark: Fleming's / Ruth's Chris / Morton's / Mastro's / The Capital Grille / Ocean Prime / STK*
+*Benchmark: Fleming's / Ruth's Chris / Morton's / Mastro's / The Capital Grille / Ocean Prime / STK / Wolfgang's / Truluck's / Steak 48 / Chart House*
 *Serves 4 · 30 min + 1 hr chill · Allergens: egg, fish, shellfish*
 
 ## Ingredients

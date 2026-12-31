@@ -1,5 +1,5 @@
 # Ahi Tuna Tartare with Avocado and Soy-Honey
-*Benchmark: Fleming's / Morton's / Mastro's / Eddie V's / STK*
+*Benchmark: Fleming's / Morton's / Mastro's / Eddie V's / STK / Wolfgang's / Truluck's*
 *Serves 4 · 25 min · Allergens: wheat, soy, fish, sesame*
 
 ## Ingredients

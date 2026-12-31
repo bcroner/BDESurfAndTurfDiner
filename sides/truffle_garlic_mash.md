@@ -1,5 +1,5 @@
 # Steakhouse Mash: Garlic, Truffle, or Sour Cream
-*Benchmark: Fleming's / Ruth's Chris / Morton's / Mastro's / Del Frisco's / Eddie V's / STK / Perry's / Lawry's / Truluck's*
+*Benchmark: Fleming's / Ruth's Chris / Morton's / Mastro's / Del Frisco's / Eddie V's / STK / Perry's / Lawry's / Wolfgang's / Truluck's / Steak 48 / Fogo de Chão*
 *Serves 6 · 45 min · Allergens: milk*
 
 ## Ingredients

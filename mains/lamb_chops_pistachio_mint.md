@@ -1,5 +1,5 @@
 # Double-Bone Lamb Chops with Pistachio-Mint Chimichurri
-*Benchmark: Fleming's / Mastro's / Del Frisco's*
+*Benchmark: Fleming's / Mastro's / Del Frisco's / Wolfgang's*
 *Serves 2 · 45 min · Allergens: tree nuts*
 
 ## Ingredients

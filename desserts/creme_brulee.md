@@ -1,5 +1,5 @@
 # Vanilla Bean Crème Brûlée
-*Benchmark: Fleming's / Morton's / The Capital Grille / Del Frisco's*
+*Benchmark: Fleming's / Morton's / The Capital Grille / Del Frisco's / Wolfgang's / Truluck's*
 *Serves 6 · 1 hr + 4 hr chill · Allergens: milk, egg*
 
 ## Ingredients

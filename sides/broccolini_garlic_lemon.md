@@ -1,5 +1,5 @@
 # Broccolini with Garlic, Lemon, and Chile
-*Benchmark: Mastro's / Del Frisco's / Ocean Prime*
+*Benchmark: Mastro's / Del Frisco's / Ocean Prime / Truluck's*
 *Serves 4 · 20 min · Allergens: milk, soy*
 
 ## Ingredients

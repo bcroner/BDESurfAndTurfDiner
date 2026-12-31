@@ -1,5 +1,5 @@
 # Cognac Lobster Bisque
-*Benchmark: Fleming's / Ruth's Chris / Morton's / Mastro's / Eddie V's / The Palm*
+*Benchmark: Fleming's / Ruth's Chris / Morton's / Mastro's / Eddie V's / The Palm / Truluck's / Chart House*
 *Serves 6 · 1 hr 45 min · Allergens: milk, fish, shellfish*
 
 ## Ingredients

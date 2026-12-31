@@ -1,5 +1,5 @@
 # House Seasoning Blends
-*Benchmark: The Capital Grille*
+*Benchmark: The Capital Grille / Wolfgang's*
 *Serves 24 · 20 min · Allergens: none listed*
 
 ## Ingredients

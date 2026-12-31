@@ -1,5 +1,5 @@
 # Steakhouse Cocktail Specs
-*Benchmark: Mastro's / Ocean Prime*
+*Benchmark: Mastro's / Ocean Prime / Truluck's*
 *Serves 1 · 10 min · Allergens: milk*
 
 ## Smoking Ketel One / Grey Goose Martini

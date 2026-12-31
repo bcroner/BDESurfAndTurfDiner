@@ -1,5 +1,5 @@
 # Colossal Maryland Lump Crab Cakes (No-Filler Spec)
-*Benchmark: Fleming's / Ruth's Chris / Morton's / Mastro's / The Capital Grille / Del Frisco's / Eddie V's / Ocean Prime / The Palm / Truluck's*
+*Benchmark: Fleming's / Ruth's Chris / Morton's / Mastro's / The Capital Grille / Del Frisco's / Eddie V's / Ocean Prime / The Palm / Wolfgang's / Truluck's / Steak 48 / Chart House*
 *Serves 4 · 25 min + 1 hr chill · Allergens: milk, egg, wheat, fish, shellfish*
 
 ## Ingredients

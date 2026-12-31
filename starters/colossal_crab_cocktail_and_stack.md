@@ -1,5 +1,5 @@
 # Colossal Crab Cocktail or Avocado Crab Stack
-*Benchmark: Ruth's Chris / Morton's / Mastro's / Ocean Prime / Smith & Wollensky*
+*Benchmark: Ruth's Chris / Morton's / Mastro's / Ocean Prime / Smith & Wollensky / Wolfgang's / Steak 48*
 *Serves 2 · 20 min · Allergens: egg, fish, shellfish*
 
 ## Ingredients

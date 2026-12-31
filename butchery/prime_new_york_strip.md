@@ -1,5 +1,5 @@
 # Prime New York Strip (16 oz)
-*Benchmark: Fleming's / Ruth's Chris / Morton's / Mastro's / Smith & Wollensky / STK*
+*Benchmark: Fleming's / Ruth's Chris / Morton's / Mastro's / Smith & Wollensky / STK / Wolfgang's / Truluck's / Steak 48 / Chart House*
 *Serves 1 · 1 hr + overnight brine · Allergens: milk, wheat, soy*
 
 ## Ingredients

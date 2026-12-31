@@ -1,5 +1,5 @@
 # Lump Crab Fried Rice
-*Benchmark: Eddie V's*
+*Benchmark: Eddie V's / Truluck's*
 *Serves 4 · 25 min · Allergens: milk, egg, wheat, soy, shellfish*
 
 ## Ingredients

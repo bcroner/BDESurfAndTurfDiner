@@ -1,5 +1,5 @@
 # Potatoes Au Gratin, Three Ways
-*Benchmark: Fleming's / Ruth's Chris / Morton's / Del Frisco's / Eddie V's / Ocean Prime / The Palm*
+*Benchmark: Fleming's / Ruth's Chris / Morton's / Del Frisco's / Eddie V's / Ocean Prime / The Palm / Truluck's / Steak 48*
 *Serves 8 · 1 hr 45 min · Allergens: milk*
 
 ## Ingredients

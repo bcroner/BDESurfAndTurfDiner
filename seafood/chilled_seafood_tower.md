@@ -1,5 +1,5 @@
 # Grand Chilled Seafood Tower
-*Benchmark: Fleming's / Morton's / Mastro's / The Capital Grille / Del Frisco's / Ocean Prime*
+*Benchmark: Fleming's / Morton's / Mastro's / The Capital Grille / Del Frisco's / Ocean Prime / Wolfgang's / Steak 48*
 *Serves 4 · 1 hr 15 min · Allergens: egg, fish, shellfish, mollusks*
 
 ## Components (Serves 2–4)

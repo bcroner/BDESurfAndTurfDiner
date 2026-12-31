@@ -1,5 +1,5 @@
 # Steakhouse Steak Frites
-*Benchmark: STK*
+*Benchmark: STK / Truluck's*
 *Serves 2 · 1 hr · Allergens: milk, wheat, soy*
 
 ## Ingredients
