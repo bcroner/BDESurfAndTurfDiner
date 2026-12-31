@@ -1,5 +1,6 @@
 # Colossal Maryland Lump Crab Cakes (No-Filler Spec)
-*Benchmark: The Capital Grille / Morton's*
+*Benchmark: Fleming's / Ruth's Chris / Morton's / Mastro's / The Capital Grille / Del Frisco's / Eddie V's / Ocean Prime / The Palm / Wolfgang's / Truluck's / Steak 48 / Chart House*
+*Serves 4 · 25 min + 1 hr chill · Allergens: milk, egg, wheat, fish, shellfish*
 
 ## Ingredients
 * **1 lb** Colossal/Jumbo lump blue crab meat, picked clean for shells (keep lumps intact)

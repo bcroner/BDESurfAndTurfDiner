@@ -1,5 +1,6 @@
 # Broiled Twin Cold-Water Lobster Tails (8 oz each)
-*Benchmark: Morton's / Fleming's*
+*Benchmark: Fleming's / Ruth's Chris / Morton's / Mastro's / Eddie V's / Lawry's / Truluck's / Steak 48 / Chart House*
+*Serves 2 · 25 min · Allergens: milk, shellfish*
 
 ## Ingredients
 * **2x** 8 oz North Atlantic or South African cold-water lobster tails
