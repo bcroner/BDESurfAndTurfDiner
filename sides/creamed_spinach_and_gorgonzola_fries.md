@@ -1,4 +1,6 @@
 # Classic Steakhouse Creamed Spinach & Gorgonzola Fries
+*Benchmark: Ruth's Chris / Morton's / Mastro's / Smith & Wollensky / The Palm / Wolfgang's*
+*Serves 4 · 1 hr · Allergens: milk, wheat*
 
 ## Creamed Spinach
 1. Blanch `2 lbs` fresh baby spinach in salted boiling water for `30 seconds`, shock in ice water, and wring completely dry in a clean kitchen towel. Chop coarsely.

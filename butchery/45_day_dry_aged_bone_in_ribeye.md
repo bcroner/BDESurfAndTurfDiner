@@ -1,5 +1,6 @@
 # 45-Day Dry-Aged Bone-In Cowboy Ribeye (22 oz)
-*Benchmark: Mastro's / The Capital Grille*
+*Benchmark: Ruth's Chris / Morton's / Mastro's / Eddie V's / Smith & Wollensky / The Capital Grille*
+*Serves 1 · 3 hr 15 min + 48 hr brine · Allergens: milk*
 
 ## Ingredients
 * **1x** 22 oz USDA Prime or American Wagyu Bone-In Ribeye (2.25 inches thick), dry-aged 45 days

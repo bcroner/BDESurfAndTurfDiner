@@ -1,5 +1,6 @@
 # Maine Lobster Mac & Cheese
-*Benchmark: Mastro's / Fleming's*
+*Benchmark: Ruth's Chris / Morton's / Mastro's / The Capital Grille / Del Frisco's / Ocean Prime / STK / Fleming's*
+*Serves 6 · 50 min · Allergens: milk, wheat, shellfish*
 
 ## Ingredients
 * **12 oz** Cavatappi pasta, boiled `2 minutes` shy of al dente

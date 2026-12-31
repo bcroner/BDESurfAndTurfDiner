@@ -1,4 +1,6 @@
 # Steakhouse Oscar Topping & Classic Béarnaise
+*Benchmark: Fleming's / Ruth's Chris / Morton's / The Palm / Perry's*
+*Serves 4 · 35 min · Allergens: milk, egg, shellfish*
 
 ## Classic Béarnaise Emulsion
 * **Reduction:** Simmer `1/4 cup` dry white wine, `1/4 cup` tarragon vinegar, `2 tbsp` minced shallots, and `1 tbsp` chopped fresh tarragon stems until reduced to `1.5 tbsp`. Strain and cool slightly.

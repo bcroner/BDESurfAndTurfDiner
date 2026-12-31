@@ -1,5 +1,6 @@
 # Grand Chilled Seafood Tower
-*Benchmark: Mastro's Ocean Club / Fleming's*
+*Benchmark: Fleming's / Morton's / Mastro's / The Capital Grille / Del Frisco's / Ocean Prime*
+*Serves 4 · 1 hr 15 min · Allergens: egg, fish, shellfish, mollusks*
 
 ## Components (Serves 2–4)
 * **Alaskan King Crab Legs:** `1.5 lbs`, pre-split along the underside shell

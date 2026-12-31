@@ -1,4 +1,6 @@
 # Cognac Peppercorn Sauce & Black Truffle Compound Butter
+*Benchmark: Morton's / Mastro's / STK*
+*Serves 4 · 25 min + 2 hr chill · Allergens: milk*
 
 ## Cognac Au Poivre Reduction
 1. Crush `2 tbsp` whole black & green peppercorns in a mortar (coarse cracked, not powder).
